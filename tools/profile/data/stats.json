@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "year": 2026,
   "created_at": "2016-08-02T11:05:11Z",
-  "stars": 46,
+  "stars": 47,
   "forks": 1,
   "followers": 10,
-  "commits_year": 1805,
-  "commits_all": 1980,
-  "prs": 282,
-  "prs_merged": 253,
+  "commits_year": 1828,
+  "commits_all": 2003,
+  "prs": 305,
+  "prs_merged": 276,
   "streak_current": 5,
   "streak_longest": 25,
   "hackathon_wins": 0,
@@ -31,7 +31,7 @@
     "Batchfile": 374
   },
   "repo_stars": {
-    "my_network_scanner": 12,
+    "my_network_scanner": 13,
     "examiner": 2,
     "pironman_grafana_dashboard": 10,
     "ensight_airflow_egitim": 2,
@@ -61,6 +61,6 @@
     "views": 107013,
     "followers": 13270
   },
-  "contributions_year": 2124,
-  "contributions_all": 2341
+  "contributions_year": 2170,
+  "contributions_all": 2387
 }
